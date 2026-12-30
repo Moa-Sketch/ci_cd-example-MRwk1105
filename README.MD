@@ -29,4 +29,4 @@ The project demonstrates the following process:
 
 The project is deployed using Netlify and can be accessed here:
 
-[CI/CD Example – Netlify Deployment](https://6b31870462c03cfeb03057b6--ci-cd-example-mrwk1105.netlify.app)
+[CI/CD Example – Netlify Deployment](https://ci-cd-example-mrwk1105.netlify.app/)
